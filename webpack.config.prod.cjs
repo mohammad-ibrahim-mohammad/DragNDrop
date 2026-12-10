@@ -1,5 +1,6 @@
 const path = require("path");
 const CleanPlugin = require("clean-webpack-plugin");
+const CopyPlugin = require("copy-webpack-plugin");
 
 module.exports = {
   mode: "production",
@@ -26,5 +27,13 @@ module.exports = {
       directory: path.join(__dirname, ""),
     },
   },
-  plugins: [new CleanPlugin.CleanWebpackPlugin()],
+  plugins: [
+    new CleanPlugin.CleanWebpackPlugin(),
+    new CopyPlugin({
+      patterns: [
+        { from: "index.html", to: "index.html" },
+        { from: "app.css", to: "app.css" },
+      ],
+    }),
+  ],
 };
