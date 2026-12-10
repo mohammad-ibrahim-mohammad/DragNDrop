@@ -1,0 +1,1 @@
+{"version":3,"file":"project-input.d.ts","sourceRoot":"","sources":["project-input.ts"],"names":[],"mappings":"AAAA,OAAO,SAAS,MAAM,kBAAkB,CAAC;AAKzC,qBAAa,YAAa,SAAQ,SAAS,CAAC,cAAc,EAAE,eAAe,CAAC;IAC1E,iBAAiB,EAAE,gBAAgB,CAAC;IACpC,uBAAuB,EAAE,gBAAgB,CAAC;IAC1C,kBAAkB,EAAE,gBAAgB,CAAC;;IAkBrC,SAAS;IAIT,aAAa;IAEb,OAAO,CAAC,gBAAgB;IA2CxB,UAAU,CAAC,KAAK,EAAE,KAAK;CASxB"}

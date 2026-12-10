@@ -8,7 +8,7 @@ module.exports = {
     filename: "bundle.js",
     path: path.resolve(__dirname, "dist"),
   },
-  devtool: "inline-source-map",
+  devtool: "source-map",
   module: {
     rules: [
       {
@@ -26,7 +26,5 @@ module.exports = {
       directory: path.join(__dirname, ""),
     },
   },
-  plugins: [
-    new CleanPlugin.CleanWebpackPlugin()
-  ],
+  plugins: [new CleanPlugin.CleanWebpackPlugin()],
 };
